@@ -1,8 +1,18 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `phil/calendar-sync` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
+
+## 0.1.4-alpha - 2026-12-11
+
+### Changed
+
+- Requires `phil/safe-http` 0.3.0-alpha and `phil/url` 0.1.6-alpha, released beside this version; earlier versions are
+  no longer accepted.
+- Accepts `phil/safe-http` 0.4, the minor version its main branch opens, as well as 0.3.
 
 ## 0.1.3-alpha - 2026-12-01
 
