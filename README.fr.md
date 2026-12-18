@@ -1,5 +1,7 @@
-<!-- phil-dev source-sha256=a05ef542f4c1ca2c2ac6f796d410bc06aeb4f08d645432007bdfb46aa3dc4c60 -->
+<!-- phil-dev source-sha256=e6790a2e6810a601d727328a59bb987f78ea0bf7fbc3e3cc293063060d258342 -->
 # phil/calendar-sync
+
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/calendar-sync/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/calendar-sync)
 
 **La synchronisation de calendriers externes : les plages occupées lues depuis des flux iCalendar, CalDAV, Google
 Calendar et Microsoft Graph, et les événements du site écrits dans ces calendriers, chaque service étant un adaptateur
@@ -81,7 +83,7 @@ $sync->withdraw($connectionId, $booking->uid);
 ## Prérequis
 
 PHP 8.5 ou une version plus récente avec `ext-dom`, `ext-intl`, `ext-libxml` et `ext-mbstring` ; le HttpClient, la HTTP
-foundation et le Clock de Symfony 8.2 ; `phil/recurrence`, `phil/safe-http` et `phil/url`. Symfony Messenger est
+foundation et le Clock de Symfony 8.2.2 ; `phil/recurrence`, `phil/safe-http` et `phil/url`. Symfony Messenger est
 facultatif.
 
 ## Contribuer

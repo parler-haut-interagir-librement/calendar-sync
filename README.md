@@ -1,5 +1,7 @@
 # phil/calendar-sync
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/calendar-sync/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/calendar-sync)
+
 **External calendar synchronization: busy times read from iCalendar feeds, CalDAV, Google Calendar and Microsoft
 Graph, and the site's events written to them, each service an adapter behind a port.**
 
@@ -74,7 +76,7 @@ $sync->withdraw($connectionId, $booking->uid);
 
 ## Requirements
 
-PHP 8.5 or later with `ext-dom`, `ext-intl`, `ext-libxml` and `ext-mbstring`; Symfony 8.2's HttpClient, HTTP
+PHP 8.5 or later with `ext-dom`, `ext-intl`, `ext-libxml` and `ext-mbstring`; Symfony 8.2.2's HttpClient, HTTP
 foundation and Clock; `phil/recurrence`, `phil/safe-http` and `phil/url`. Symfony Messenger is optional.
 
 ## Contributing

@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=8289001e6d93c80a3b2fe3481120bb792826994b60278a8e3b300758a16549e8 -->
+<!-- phil-dev source-sha256=32b1def5fc709f905708a9f74b633e151d5108fb628be16ea3d1410e8d9b28b2 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,12 @@
 Tous les changements notables de `phil/calendar-sync` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.6-alpha - 2026-12-18
+
+### Modifié
+
+- Accepte `phil/url` 0.3, la version mineure qu'ouvre sa branche principale, ainsi que 0.2.
 
 ## 0.1.5-alpha - 2026-12-16
 
