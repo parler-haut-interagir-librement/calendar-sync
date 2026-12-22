@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=32b1def5fc709f905708a9f74b633e151d5108fb628be16ea3d1410e8d9b28b2 -->
+<!-- phil-dev source-sha256=b415b194ea26d566e6670521c2f84afae803b02c7d441ef102ee67f37c897219 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,13 @@
 Tous les changements notables de `phil/calendar-sync` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.7-alpha - 2026-12-22
+
+### Corrigé
+
+- Une période occupée donnée par une `DURATION`, ou par une fin dans un autre fuseau, dure le temps prévu autour d'un
+  changement d'heure, quand l'horloge est dans un fuseau qui en a un : l'écart était d'une heure.
 
 ## 0.1.6-alpha - 2026-12-18
 
